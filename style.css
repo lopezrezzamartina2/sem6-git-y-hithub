@@ -1,0 +1,100 @@
+/* estilos del header */
+/* flex siempre a etiquetas contenedoras y me sirve para ponerlos uno al lado del otro.
+Flex trabaja o con filas o con columnas y hay dos elementos que trabajan con el.
+Si trabajo con filas 
+justify-content alinea horizontal
+aligne items me alinea vertical.
+CUANDO TRABAJO CON COLUMNAS ES AL REVES*/
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+header {
+    width: 100%;
+    background-color: #2B2B2B ;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40;
+}
+/* toma la h del elemento mas grande si no le aplico altura */
+header img {
+    width: 25%;
+}
+
+ul {
+    display: flex;
+    list-style: none; /* sacarle los puntos y lineas */
+    color: whitesmoke;
+    gap: 15px ; /*para generar espacio entre los elementos, hay para filas o columnas pero como fle solo trabaja con uno o el otro no hace falta aclarar  */
+    padding-right: 30px;
+}
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: nowrap;
+    /* este nowrap hace que el contenido se adapte a la pantalla para que no se cree una nueva fila o columna. Pero puedo poner wrap si quiero que se rompa eso */
+}
+main .textos{ 
+    text-align: center;
+}
+
+main .textos h1 span{
+    display: block;
+}
+
+main .img{ 
+    display: flex;
+    justify-content: center;
+}
+
+main .img img{ 
+    width: 60%;
+}
+
+main .textos .boton{
+    background-color: #2B2B2B;
+    color: whitesmoke;
+    display: inline-block ;
+    padding: 1x;
+    margin-top: 10px;
+    border: top left radius 30px;
+    border-bottom-left-radius: 30px;
+    flex-wrap: nowrap;
+}
+
+section div{
+    background-color: #2B2B2B;
+    display: flex;
+    color: whitesmoke;
+    width: 100%;
+    justify-content: space-around;
+}
+
+section img{
+    width: 25%;
+
+}
+
+section .contenido {
+  display: flex;
+  flex-direction: column;
+}
+
+section .contenido p, section .contenido h2 {
+    text-align: center;
+}
+
+
+section .imagen-contenido{
+    align-self: center;
+}
+
+footer{ 
+    display: flex;
+    justify-content: center;
+}
